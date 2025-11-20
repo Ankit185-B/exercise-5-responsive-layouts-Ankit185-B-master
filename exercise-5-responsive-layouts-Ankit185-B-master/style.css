@@ -214,23 +214,42 @@ footer .copyright {
   font-size: 1.4rem;
 }
 /*-------- MEDIA QUERIES ---------*/
-@media (min-width: 768px) {
- .toggle {
-    display: none;
-  }
-  header nav ul {
-    display: flex;;
-    flex-direction: row;
-    justify-content: space-between;
-  }
-header .container {
-  justify-content:center;
-}
-}
-/*-------- larger devices ---------*/
-@media (min-width: 1024px) {
- 
-  }
 /* Medium devices (vertical ipads, 768px and up) */
 @media only screen and (min-width: 768px) {
-} 
+  header {
+    padding:18px 0;
+  }
+  /* Make header container control horizontal layout */
+  header .container {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+    max-width:960px;
+    margin:0 auto;
+  }
+  /* Hide hamburger menuu */
+  header .toggle {
+    display:none;
+  }
+  /* Make sure nav is visible and inline */
+  header nav {
+    display:block;
+  }
+  header nav ul {
+    display:flex;
+    flex-direction:row;
+    gap:24px;
+    margin:0;
+    padding:0;
+  }
+  header nav ul li {
+    list-style:none;
+  }
+  header nav a {
+    color:white;
+    text-decoration: none;
+    padding:6px 0;
+    display:inline-block;
+  }
+}
