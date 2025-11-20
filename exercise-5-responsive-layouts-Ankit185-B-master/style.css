@@ -272,4 +272,13 @@ footer .copyright {
   .things-to-do .container-intro p {
    width: 60%;
   }
+  /* Cards: two-column layout */
+  .things-to-do .container-cards {
+    display:flex;
+    flex-wrap:wrap;
+    gap:24px;
+  }
+  .things-to-do article {
+    width:calc(50% - 12px);
+  }
 }
