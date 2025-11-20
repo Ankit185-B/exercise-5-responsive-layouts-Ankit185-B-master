@@ -356,9 +356,40 @@ footer .copyright {
     width:100%;
     height:auto;  
   }
-
-
-
+  /*Footer layout: 3 column layouts */
+  footer .container {
+    max-width:800px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:40px;
+    padding:60px 0;
+  }
+  footer .container > section,
+  footer .container > nav {
+    margin:0;
+  }
+  footer h2 {
+    font-size:1.2 rem;
+    margin-bottom:16px;
+  }
+  footer address,
+  footer nav ul {
+    font-size:1.1 rem;
+    line-height:1.6;
+  }
+  footer nav ul li {
+    padding-bottom:4px;
+    list-style:none;
+  }
+  footer a {
+    text-decoration:none;
+    color: #4A4A4A;
+  }
+  footer address a {
+  display:block;
+  margin-bottom:8px;
+  }
 } 
 
     
