@@ -281,4 +281,13 @@ footer .copyright {
   .things-to-do article {
     width:calc(50% - 12px);
   }
+  /* Weddings section: two-column layout */
+  .weddinngs ul {
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:16px;
+  }
+  .weddings img {
+    width: 25%;
+  }
 }
