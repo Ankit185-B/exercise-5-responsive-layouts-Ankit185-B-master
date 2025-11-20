@@ -344,6 +344,19 @@ footer .copyright {
   .things-to-do article {
     width:100%;
   }
+  /* Weddings: 4 columns layout*/
+  .weddings ul {
+    max-width:800px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:24px;
+  }
+  .weddings img {
+    width:100%;
+    height:auto;  
+  }
+
 
 
 } 
