@@ -258,19 +258,24 @@ footer .copyright {
 
 /* Things to do: show intro image and two-column layout */
   .things-to-do .container-intro {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 24px;
   align-items: center;
   padding-bottom:48px;
   }
   .things-to-do .container-intro img {
-  display: block;
-  width: 40%;
-  height:auto;
-  object-fit:cover;
+  width:100%;
+  grid-column:2 /3;
   }
   .things-to-do .container-intro p {
    width: 60%;
+  }
+  /*left column content*/
+  .things-to-do .container-intro h2,
+  .things-to-do .container-intro p,
+  .things-to-do .container-intro a {  
+   grid-column:1 / 2;
   }
   /* Cards: two-column layout */
   .things-to-do .container-cards {
@@ -282,12 +287,14 @@ footer .copyright {
     width:calc(50% - 12px);
   }
   /* Weddings section: two-column layout */
-  .weddinngs ul {
+  .weddings ul {
     display:grid;
-    grid-template-columns:repeat(3, 1fr);
+    grid-template-columns:repeat(4, 1fr);
     gap:16px;
   }
   .weddings img {
-    width: 25%;
+    margin-bottom:0;
+    width:100%;
+    height:auto;
   }
 }
