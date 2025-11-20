@@ -252,4 +252,24 @@ footer .copyright {
     padding:6px 0;
     display:inline-block;
   }
+  h1 {
+    font-size:3.6rem;
+  }
+
+/* Things to do: show intro image and two-column layout */
+  .things-to-do .container-intro {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding-bottom:48px;
+  }
+  .things-to-do .container-intro img {
+  display: block;
+  width: 40%;
+  height:auto;
+  object-fit:cover;
+  }
+  .things-to-do .container-intro p {
+   width: 60%;
+  }
 }
