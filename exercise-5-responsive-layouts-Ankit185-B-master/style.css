@@ -325,7 +325,27 @@ footer .copyright {
     width:fit-content;
     font-size:1.1 rem;
   }
-  
+  /* Things to do section */
+  .things-to-do .container-intro {
+    max-width:800px;
+    margin:0 auto;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    padding-bottom:60px;
+  }
+  /* Cards: 3 columns layout*/
+  .things-to-do .container-cards {
+    max-width:800px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:32px;
+  }
+  .things-to-do article {
+    width:100%;
+  }
+
+
 } 
 
     
